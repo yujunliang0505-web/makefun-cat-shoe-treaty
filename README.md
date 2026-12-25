@@ -13,6 +13,14 @@ An entry for the [make.fun bounty](https://make.fun/bounty/u-tidy-panda-32-the-f
 > her would void the peace treaty we signed after the 3 a.m.
 > hallway incident.
 
+## Why this line
+
+A cat asleep on your shoes is a hostage situation everyone
+recognises, but the treaty is what makes it specific: there
+was an incident, terms were negotiated, and waking her now
+would restart a war the speaker barely survived. The boss
+gets an excuse; the reader gets a whole household history.
+
 ## Run it
 
     python3 main.py
